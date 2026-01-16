@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            background-image: url(https://wallpapers.com/images/hd/spanish-5yxtnqhnk1zvusq3.jpg);
+            background-size: cover;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        #caja-login {
+            color: white;
+            background-color: rgba( 0, 0, 0, 0.5);
+            border: 2px solid black;
+            text-align: center;
+            border-radius: 10px;
+            padding: 10px;
+        }
+        form {text-align: right;}
+        #caja-login img {width: 60%;}
+        la
+        #caja1 {
+            border: 2px solid black;
+            height: 200px;
+            width: 200px;
+            overflow: scroll;
+            cursor: pointer;    
+            transition: width 2s,background-color 2s;
+            box-shadow: 3px 3px 3px brown;
+            background-color: rgba(200, 100, 0, 0.25);
+            
+        }
+
+        #caja1:hover {
+            width: 400px;
+            background-color: aquamarine;
+            transform: scaleY(1.05);
+            transform: rotateY(45);
+        }
+    </style>
+</head>
+<body>
+<div id="caja-login">
+    <h1>Regístrese</h1>
+    <img src="imagenes/usuario.png" alt="">
+    <form action="login.php">
+        <p>
+        <label for="">Usuario</label>
+        <input type="text" name="usuari" id="usuari">
+        </p>
+        <p>
+            <label for="password">Contraseña</label>
+            <input type="password" name="password" id="password">
+        </p>
+        <p>
+        <input type="submit" value="Registrarse">
+        </p>
+    </form>
+</div>
+</body>
+</html>
